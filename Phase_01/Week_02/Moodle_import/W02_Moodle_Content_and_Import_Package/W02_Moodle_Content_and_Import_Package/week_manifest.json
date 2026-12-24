@@ -1,0 +1,906 @@
+{
+  "package": "W02_Moodle_Content_and_Import_Package",
+  "version": "1.0",
+  "status": "Staging handoff — actual Moodle import and configuration pending",
+  "week": 2,
+  "phase": 1,
+  "title": "Week 2 — Introduction to AI, Generative AI and LLMs",
+  "days": [
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "scheduled_minutes": 1800,
+  "live_minutes": 240,
+  "competencies": [
+    "C01.1",
+    "C01.2",
+    "C01.3",
+    "C01.4",
+    "C01.5",
+    "C01.6"
+  ],
+  "reinforced_competencies": [
+    "C00.7",
+    "C00.8"
+  ],
+  "dependencies": [
+    "Existing Phase 1 master course and 72-objective framework",
+    "Repaired Question Bank; approved Moodle version and roles",
+    "Approved local workstation, Moodle, closed AI Tutor and staff presentation exports"
+  ],
+  "activities": [
+    {
+      "activity_id": "W02_D006_GUIDE",
+      "section": "Week 2 — Introduction to AI, Generative AI and LLMs",
+      "day": 6,
+      "order": 1,
+      "moodle_type": "Book",
+      "display_title": "Day 006 — Student Guide: Introduction to Artificial Intelligence and Machine Learning",
+      "content_or_admin_import_file": "01_Student_Content/Day_006/W02_D006_Student_Guide_Book.zip",
+      "attachment_or_category": "01_Student_Content/Day_006/W02_D006_Student_Guide_Full.html",
+      "audience": "Student",
+      "max_grade": "No grade",
+      "target_or_pass": "",
+      "attempts": "",
+      "completion": "View activity; not mastery",
+      "relative_availability": "Day 006, facility-local instructional schedule",
+      "release_control": "Release by instructor; no later-day access until authorized",
+      "estimated_effort": "100 min guided + 90 min independent",
+      "setup_notes": "11 chapters (overview + Tabs 1–10); practice built in; Day 010 LC-10 rehearsal is ungraded and separate"
+    },
+    {
+      "activity_id": "W02_D006_QUIZ",
+      "section": "Week 2 — Introduction to AI, Generative AI and LLMs",
+      "day": 6,
+      "order": 2,
+      "moodle_type": "Quiz",
+      "display_title": "Day 006 — 10-Question Knowledge Check",
+      "content_or_admin_import_file": "02_Restricted_Instructor_Admin/question-bank/W02_All_50_Questions.xml",
+      "attachment_or_category": "$course$/top/W02 Introduction to AI, Generative AI and LLMs/D006 Knowledge Check",
+      "audience": "Student activity; XML restricted",
+      "max_grade": "10",
+      "target_or_pass": "8/10 formative target",
+      "attempts": "1 initial attempt; instructor-controlled reassessment after remediation",
+      "completion": "Receive grade; designated minimum tracked separately",
+      "relative_availability": "Day 006, facility-local instructional schedule",
+      "release_control": "After study/rehearsal; restrict review until authorized",
+      "estimated_effort": "15 min; day 010 15 min designated; 15 min feedback/review separately",
+      "setup_notes": "All 10 named items for this day; 1 mark each; maximum 10; deferred feedback; options shuffled; no AI/peer assistance; timer policy and accommodations verified"
+    },
+    {
+      "activity_id": "W02_D006_PROJECT",
+      "section": "Week 2 — Introduction to AI, Generative AI and LLMs",
+      "day": 6,
+      "order": 3,
+      "moodle_type": "Assignment",
+      "display_title": "Day 006 — AI in Everyday Work — Use-Case Classification",
+      "content_or_admin_import_file": "01_Student_Content/Day_006/W02_D006_Assignment_Description.html",
+      "attachment_or_category": "01_Student_Content/Day_006/W02_D006_Daily_Project_Assignment.docx",
+      "audience": "Student activity",
+      "max_grade": "20",
+      "target_or_pass": "16/20 formative satisfactory target + complete evidence and safeguards",
+      "attempts": "Instructor-directed independent revision",
+      "completion": "Submit + receive grade; separate manual evidence and academic signoff",
+      "relative_availability": "Day 006, facility-local instructional schedule",
+      "release_control": "Release by instructor; no later-day access until authorized",
+      "estimated_effort": "80 min mandatory formative project",
+      "setup_notes": "One required individual editable file W02_D006_Use_Case_Classification (.docx/.odt or approved equivalent); attach assignment reference; native rubric 5 × 0–4; Classification using supplied fictional cases; independent reasoning."
+    },
+    {
+      "activity_id": "W02_D007_GUIDE",
+      "section": "Week 2 — Introduction to AI, Generative AI and LLMs",
+      "day": 7,
+      "order": 1,
+      "moodle_type": "Book",
+      "display_title": "Day 007 — Student Guide: Generative AI, Foundation Models and Large Language Models",
+      "content_or_admin_import_file": "01_Student_Content/Day_007/W02_D007_Student_Guide_Book.zip",
+      "attachment_or_category": "01_Student_Content/Day_007/W02_D007_Student_Guide_Full.html",
+      "audience": "Student",
+      "max_grade": "No grade",
+      "target_or_pass": "",
+      "attempts": "",
+      "completion": "View activity; not mastery",
+      "relative_availability": "Day 007, facility-local instructional schedule",
+      "release_control": "Release by instructor; no later-day access until authorized",
+      "estimated_effort": "100 min guided + 90 min independent",
+      "setup_notes": "11 chapters (overview + Tabs 1–10); practice built in; Day 010 LC-10 rehearsal is ungraded and separate"
+    },
+    {
+      "activity_id": "W02_D007_QUIZ",
+      "section": "Week 2 — Introduction to AI, Generative AI and LLMs",
+      "day": 7,
+      "order": 2,
+      "moodle_type": "Quiz",
+      "display_title": "Day 007 — 10-Question Knowledge Check",
+      "content_or_admin_import_file": "02_Restricted_Instructor_Admin/question-bank/W02_All_50_Questions.xml",
+      "attachment_or_category": "$course$/top/W02 Introduction to AI, Generative AI and LLMs/D007 Knowledge Check",
+      "audience": "Student activity; XML restricted",
+      "max_grade": "10",
+      "target_or_pass": "8/10 formative target",
+      "attempts": "1 initial attempt; instructor-controlled reassessment after remediation",
+      "completion": "Receive grade; designated minimum tracked separately",
+      "relative_availability": "Day 007, facility-local instructional schedule",
+      "release_control": "After study/rehearsal; restrict review until authorized",
+      "estimated_effort": "15 min; day 010 15 min designated; 15 min feedback/review separately",
+      "setup_notes": "All 10 named items for this day; 1 mark each; maximum 10; deferred feedback; options shuffled; no AI/peer assistance; timer policy and accommodations verified"
+    },
+    {
+      "activity_id": "W02_D007_PROJECT",
+      "section": "Week 2 — Introduction to AI, Generative AI and LLMs",
+      "day": 7,
+      "order": 3,
+      "moodle_type": "Assignment",
+      "display_title": "Day 007 — Generative AI Capability and Use-Case Comparison",
+      "content_or_admin_import_file": "01_Student_Content/Day_007/W02_D007_Assignment_Description.html",
+      "attachment_or_category": "01_Student_Content/Day_007/W02_D007_Daily_Project_Assignment.docx",
+      "audience": "Student activity",
+      "max_grade": "20",
+      "target_or_pass": "16/20 formative satisfactory target + complete evidence and safeguards",
+      "attempts": "Instructor-directed independent revision",
+      "completion": "Submit + receive grade; separate manual evidence and academic signoff",
+      "relative_availability": "Day 007, facility-local instructional schedule",
+      "release_control": "Release by instructor; no later-day access until authorized",
+      "estimated_effort": "80 min mandatory formative project",
+      "setup_notes": "One required individual editable file W02_D007_Generative_AI_Comparison (.docx/.odt or approved equivalent); attach assignment reference; native rubric 5 × 0–4; Six cases and supplied mock data; authorized actual text example or fully valid prepared example."
+    },
+    {
+      "activity_id": "W02_D008_GUIDE",
+      "section": "Week 2 — Introduction to AI, Generative AI and LLMs",
+      "day": 8,
+      "order": 1,
+      "moodle_type": "Book",
+      "display_title": "Day 008 — Student Guide: How LLMs Generate Responses: Tokens, Context and Prediction",
+      "content_or_admin_import_file": "01_Student_Content/Day_008/W02_D008_Student_Guide_Book.zip",
+      "attachment_or_category": "01_Student_Content/Day_008/W02_D008_Student_Guide_Full.html",
+      "audience": "Student",
+      "max_grade": "No grade",
+      "target_or_pass": "",
+      "attempts": "",
+      "completion": "View activity; not mastery",
+      "relative_availability": "Day 008, facility-local instructional schedule",
+      "release_control": "Release by instructor; no later-day access until authorized",
+      "estimated_effort": "100 min guided + 90 min independent",
+      "setup_notes": "11 chapters (overview + Tabs 1–10); practice built in; Day 010 LC-10 rehearsal is ungraded and separate"
+    },
+    {
+      "activity_id": "W02_D008_QUIZ",
+      "section": "Week 2 — Introduction to AI, Generative AI and LLMs",
+      "day": 8,
+      "order": 2,
+      "moodle_type": "Quiz",
+      "display_title": "Day 008 — 10-Question Knowledge Check",
+      "content_or_admin_import_file": "02_Restricted_Instructor_Admin/question-bank/W02_All_50_Questions.xml",
+      "attachment_or_category": "$course$/top/W02 Introduction to AI, Generative AI and LLMs/D008 Knowledge Check",
+      "audience": "Student activity; XML restricted",
+      "max_grade": "10",
+      "target_or_pass": "8/10 formative target",
+      "attempts": "1 initial attempt; instructor-controlled reassessment after remediation",
+      "completion": "Receive grade; designated minimum tracked separately",
+      "relative_availability": "Day 008, facility-local instructional schedule",
+      "release_control": "After study/rehearsal; restrict review until authorized",
+      "estimated_effort": "15 min; day 010 15 min designated; 15 min feedback/review separately",
+      "setup_notes": "All 10 named items for this day; 1 mark each; maximum 10; deferred feedback; options shuffled; no AI/peer assistance; timer policy and accommodations verified"
+    },
+    {
+      "activity_id": "W02_D008_PROJECT",
+      "section": "Week 2 — Introduction to AI, Generative AI and LLMs",
+      "day": 8,
+      "order": 3,
+      "moodle_type": "Assignment",
+      "display_title": "Day 008 — LLM Response and Context Comparison Lab",
+      "content_or_admin_import_file": "01_Student_Content/Day_008/W02_D008_Assignment_Description.html",
+      "attachment_or_category": "01_Student_Content/Day_008/W02_D008_Daily_Project_Assignment.docx",
+      "audience": "Student activity",
+      "max_grade": "20",
+      "target_or_pass": "16/20 formative satisfactory target + complete evidence and safeguards",
+      "attempts": "Instructor-directed independent revision",
+      "completion": "Submit + receive grade; separate manual evidence and academic signoff",
+      "relative_availability": "Day 008, facility-local instructional schedule",
+      "release_control": "Release by instructor; no later-day access until authorized",
+      "estimated_effort": "80 min mandatory formative project",
+      "setup_notes": "One required individual editable file W02_D008_LLM_Context_Lab (.docx/.odt or approved equivalent); attach assignment reference; native rubric 5 × 0–4; Authorized actual or fully valid prepared response pairs; identify evidence source."
+    },
+    {
+      "activity_id": "W02_D009_GUIDE",
+      "section": "Week 2 — Introduction to AI, Generative AI and LLMs",
+      "day": 9,
+      "order": 1,
+      "moodle_type": "Book",
+      "display_title": "Day 009 — Student Guide: AI Capabilities, Limitations, Hallucinations and Responsible Use",
+      "content_or_admin_import_file": "01_Student_Content/Day_009/W02_D009_Student_Guide_Book.zip",
+      "attachment_or_category": "01_Student_Content/Day_009/W02_D009_Student_Guide_Full.html",
+      "audience": "Student",
+      "max_grade": "No grade",
+      "target_or_pass": "",
+      "attempts": "",
+      "completion": "View activity; not mastery",
+      "relative_availability": "Day 009, facility-local instructional schedule",
+      "release_control": "Release by instructor; no later-day access until authorized",
+      "estimated_effort": "100 min guided + 90 min independent",
+      "setup_notes": "11 chapters (overview + Tabs 1–10); practice built in; Day 010 LC-10 rehearsal is ungraded and separate"
+    },
+    {
+      "activity_id": "W02_D009_QUIZ",
+      "section": "Week 2 — Introduction to AI, Generative AI and LLMs",
+      "day": 9,
+      "order": 2,
+      "moodle_type": "Quiz",
+      "display_title": "Day 009 — 10-Question Knowledge Check",
+      "content_or_admin_import_file": "02_Restricted_Instructor_Admin/question-bank/W02_All_50_Questions.xml",
+      "attachment_or_category": "$course$/top/W02 Introduction to AI, Generative AI and LLMs/D009 Knowledge Check",
+      "audience": "Student activity; XML restricted",
+      "max_grade": "10",
+      "target_or_pass": "8/10 formative target",
+      "attempts": "1 initial attempt; instructor-controlled reassessment after remediation",
+      "completion": "Receive grade; designated minimum tracked separately",
+      "relative_availability": "Day 009, facility-local instructional schedule",
+      "release_control": "After study/rehearsal; restrict review until authorized",
+      "estimated_effort": "15 min; day 010 15 min designated; 15 min feedback/review separately",
+      "setup_notes": "All 10 named items for this day; 1 mark each; maximum 10; deferred feedback; options shuffled; no AI/peer assistance; timer policy and accommodations verified"
+    },
+    {
+      "activity_id": "W02_D009_PROJECT",
+      "section": "Week 2 — Introduction to AI, Generative AI and LLMs",
+      "day": 9,
+      "order": 3,
+      "moodle_type": "Assignment",
+      "display_title": "Day 009 — AI Output Reliability and Safe-Use Review",
+      "content_or_admin_import_file": "01_Student_Content/Day_009/W02_D009_Assignment_Description.html",
+      "attachment_or_category": "01_Student_Content/Day_009/W02_D009_Daily_Project_Assignment.docx",
+      "audience": "Student activity",
+      "max_grade": "20",
+      "target_or_pass": "16/20 formative satisfactory target + complete evidence and safeguards",
+      "attempts": "Instructor-directed independent revision",
+      "completion": "Submit + receive grade; separate manual evidence and academic signoff",
+      "relative_availability": "Day 009, facility-local instructional schedule",
+      "release_control": "Release by instructor; no later-day access until authorized",
+      "estimated_effort": "80 min mandatory formative project",
+      "setup_notes": "One required individual editable file W02_D009_Reliability_Review (.docx/.odt or approved equivalent); attach assignment reference; native rubric 5 × 0–4; Use one supplied fictional case and reference; perform independent review."
+    },
+    {
+      "activity_id": "W02_D010_GUIDE",
+      "section": "Week 2 — Introduction to AI, Generative AI and LLMs",
+      "day": 10,
+      "order": 1,
+      "moodle_type": "Book",
+      "display_title": "Day 010 — Student Guide: Approved AI Platform and Tutor Proficiency — AI Foundations Assessment",
+      "content_or_admin_import_file": "01_Student_Content/Day_010/W02_D010_Student_Guide_Book.zip",
+      "attachment_or_category": "01_Student_Content/Day_010/W02_D010_Student_Guide_Full.html",
+      "audience": "Student",
+      "max_grade": "No grade",
+      "target_or_pass": "",
+      "attempts": "",
+      "completion": "View activity; not mastery",
+      "relative_availability": "Day 010, facility-local instructional schedule",
+      "release_control": "Release by instructor; no later-day access until authorized",
+      "estimated_effort": "80 min guided + 120 min independent + 40 min ungraded rehearsal",
+      "setup_notes": "11 chapters (overview + Tabs 1–10); practice built in; Day 010 LC-10 rehearsal is ungraded and separate"
+    },
+    {
+      "activity_id": "W02_D010_QUIZ",
+      "section": "Week 2 — Introduction to AI, Generative AI and LLMs",
+      "day": 10,
+      "order": 2,
+      "moodle_type": "Quiz",
+      "display_title": "Day 010 — AI Foundations Assessment — 10-Question Knowledge Check",
+      "content_or_admin_import_file": "02_Restricted_Instructor_Admin/question-bank/W02_All_50_Questions.xml",
+      "attachment_or_category": "$course$/top/W02 Introduction to AI, Generative AI and LLMs/D010 Knowledge Check",
+      "audience": "Student activity; XML restricted",
+      "max_grade": "10",
+      "target_or_pass": "8/10 minimum (designated cumulative assessment)",
+      "attempts": "1 initial attempt; instructor-controlled reassessment after remediation",
+      "completion": "Receive grade; designated minimum tracked separately",
+      "relative_availability": "Day 010, facility-local instructional schedule",
+      "release_control": "After study/rehearsal; restrict review until authorized",
+      "estimated_effort": "15 min; day 010 15 min designated; 15 min feedback/review separately",
+      "setup_notes": "All 10 named items for this day; 1 mark each; maximum 10; deferred feedback; options shuffled; no AI/peer assistance; timer policy and accommodations verified"
+    },
+    {
+      "activity_id": "W02_D010_PROJECT",
+      "section": "Week 2 — Introduction to AI, Generative AI and LLMs",
+      "day": 10,
+      "order": 3,
+      "moodle_type": "Assignment",
+      "display_title": "Day 010 — AI Foundations Platform Proficiency Demonstration",
+      "content_or_admin_import_file": "01_Student_Content/Day_010/W02_D010_Assignment_Description.html",
+      "attachment_or_category": "01_Student_Content/Day_010/W02_D010_Daily_Project_Assignment.docx",
+      "audience": "Student activity",
+      "max_grade": "20",
+      "target_or_pass": "16/20 plus verified required individual evidence and essential safeguards (designated)",
+      "attempts": "Instructor-controlled reassessment; up to two standard after documented valid designated failure",
+      "completion": "Submit + receive grade; separate manual evidence and academic signoff",
+      "relative_availability": "Day 010, facility-local instructional schedule",
+      "release_control": "Open designated after ungraded rehearsal and quiz",
+      "estimated_effort": "90 min designated practical assessment (in assessment block)",
+      "setup_notes": "One required individual editable file W02_D010_Platform_Proficiency (.docx/.odt or approved equivalent); attach assignment reference; native rubric 5 × 0–4; Actual individual platform operation and permitted interaction required; CF-R10 only supplements C2 deficiencies; do not count prepared output as actual operation."
+    }
+  ],
+  "presentation_sources": [
+    {
+      "day_id": "W02_D006",
+      "expected_filename": "W02_D006_Instructor_Presentation.pptx",
+      "source_link": "https://chatgpt.com/space/page_9fec35689d288191a69ce028a534f2db",
+      "handling": "Instructor-only editable source; export/download PPTX in the presentation UI if available. Store locally; verify notes and instructor-only access."
+    },
+    {
+      "day_id": "W02_D007",
+      "expected_filename": "W02_D007_Instructor_Presentation.pptx",
+      "source_link": "https://chatgpt.com/space/page_4797e139050c8191b68ca7cb95003d08",
+      "handling": "Instructor-only editable source; export/download PPTX in the presentation UI if available. Store locally; verify notes and instructor-only access."
+    },
+    {
+      "day_id": "W02_D008",
+      "expected_filename": "W02_D008_Instructor_Presentation.pptx",
+      "source_link": "https://chatgpt.com/space/page_a3f4e153ff4c81918075b9e2ae16a8ff",
+      "handling": "Instructor-only editable source; export/download PPTX in the presentation UI if available. Store locally; verify notes and instructor-only access."
+    },
+    {
+      "day_id": "W02_D009",
+      "expected_filename": "W02_D009_Instructor_Presentation.pptx",
+      "source_link": "https://chatgpt.com/space/page_1ecc7b4fe67c8191b7ec900883302361",
+      "handling": "Instructor-only editable source; export/download PPTX in the presentation UI if available. Store locally; verify notes and instructor-only access."
+    },
+    {
+      "day_id": "W02_D010",
+      "expected_filename": "W02_D010_Instructor_Presentation.pptx",
+      "source_link": "https://chatgpt.com/space/page_c0c98ec32664819194bf5873da5409e2",
+      "handling": "Instructor-only editable source; export/download PPTX in the presentation UI if available. Store locally; verify notes and instructor-only access."
+    }
+  ],
+  "student_content_directory": "01_Student_Content",
+  "restricted_directory": "02_Restricted_Instructor_Admin",
+  "native_imports": [
+    "Question-bank XML (weekly OR daily)",
+    "Book chapter ZIP files"
+  ],
+  "not_native_imports": [
+    "This complete ZIP",
+    "Activity configuration CSV",
+    "Rubric levels CSV",
+    "Competency mapping CSV"
+  ],
+  "files": [
+    {
+      "path": "00_START_HERE.html",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "62f9d578f3e7841bad7cbcd2fcaca4f3f369e0f0500e3b6d25dce31d1eaea0ae",
+      "bytes": 18980
+    },
+    {
+      "path": "01_Student_Content/Day_006/W02_D006_Assignment_Description.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "e4d16ac50325fdda292a2c3725d004dbcc046bc747754f18e9d94f2e0c9cefed",
+      "bytes": 15107
+    },
+    {
+      "path": "01_Student_Content/Day_006/W02_D006_Daily_Project_Assignment.docx",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "f9f6f8a7c54508a39bc01724e3e6249e871c36d0f1d76b7ddef510d7d10eb270",
+      "bytes": 42832
+    },
+    {
+      "path": "01_Student_Content/Day_006/W02_D006_Published_Scoring_Criteria.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "cb4d9efdc14639731d8fbb9b6007f28424e271d107f07f507c25c2e89b3b5b75",
+      "bytes": 3099
+    },
+    {
+      "path": "01_Student_Content/Day_006/W02_D006_Student_Guide.docx",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "b4b724f03ba3ec6950ccc99ad0734949d0ff5f700e09b6c858a4fc40539b9e82",
+      "bytes": 52385
+    },
+    {
+      "path": "01_Student_Content/Day_006/W02_D006_Student_Guide_Book.zip",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "1c244b6dacafa96ffe8b9eaabe7c65e800945c9cbaca9a157128a15fc9cb45cd",
+      "bytes": 21868
+    },
+    {
+      "path": "01_Student_Content/Day_006/W02_D006_Student_Guide_Full.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "8a7ddb61de08ac309fd3e069d5235e49f514660a13f6d8b2af1374fdb7213e23",
+      "bytes": 52689
+    },
+    {
+      "path": "01_Student_Content/Day_007/W02_D007_Assignment_Description.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "39a23d2f8f5eb0e939980be6a8d2b8623459fd48affb3c99e4a3df0492d5f02f",
+      "bytes": 24815
+    },
+    {
+      "path": "01_Student_Content/Day_007/W02_D007_Daily_Project_Assignment.docx",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "3e7e1a81c72900aca602c3b2461621fd255c46f8c89bf8682d7bd39225968fe1",
+      "bytes": 45171
+    },
+    {
+      "path": "01_Student_Content/Day_007/W02_D007_Published_Scoring_Criteria.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "833de24f26b5a50a15a441620a62990f8e0663798cd4fd559f4764c424e93d0a",
+      "bytes": 3098
+    },
+    {
+      "path": "01_Student_Content/Day_007/W02_D007_Student_Guide.docx",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "4fa3411bbc13c87972f96f5c46600c76e205ced686868d945f66ffd1db2ea145",
+      "bytes": 51352
+    },
+    {
+      "path": "01_Student_Content/Day_007/W02_D007_Student_Guide_Book.zip",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "972641e2301a0c0ad2130013922a94e96edc01b93051c1255fd4b7e201d6b3b9",
+      "bytes": 21059
+    },
+    {
+      "path": "01_Student_Content/Day_007/W02_D007_Student_Guide_Full.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "154117ec2917b9d309f04f8a5b20a2b03705d98efed243ea2eab7d0db2648f7f",
+      "bytes": 50767
+    },
+    {
+      "path": "01_Student_Content/Day_008/W02_D008_Assignment_Description.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "80e91710325cc438253a404206f18417be83fe5995d36672bd8fefcdab552c74",
+      "bytes": 25874
+    },
+    {
+      "path": "01_Student_Content/Day_008/W02_D008_Daily_Project_Assignment.docx",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "272cc12745f9cb4a8c1c29e81b85846314226542982e8b9eb8c7c50013fb703e",
+      "bytes": 45067
+    },
+    {
+      "path": "01_Student_Content/Day_008/W02_D008_Published_Scoring_Criteria.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "0501da391c3b0fe982d9733c6a10aad41b1baff4fe119e207c800eba512f3732",
+      "bytes": 3104
+    },
+    {
+      "path": "01_Student_Content/Day_008/W02_D008_Student_Guide.docx",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "6e2550d8f8636d1cb02d43837c0d2cf758b97b7b965c47025b3880dab67ee512",
+      "bytes": 51017
+    },
+    {
+      "path": "01_Student_Content/Day_008/W02_D008_Student_Guide_Book.zip",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "52b03d2374c63ba3e23be60b4b714f18b665b7260fdeca3e32158ce247ef9651",
+      "bytes": 20426
+    },
+    {
+      "path": "01_Student_Content/Day_008/W02_D008_Student_Guide_Full.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "bd5a3240efa145ff7964348e1e87bb8ae3e1fbb7f5fec153e5f585aa48943836",
+      "bytes": 48440
+    },
+    {
+      "path": "01_Student_Content/Day_009/W02_D009_Assignment_Description.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "b5d41fc4a33623aaccae950be76490efc356302076b29b0612a4fc3a99ff655d",
+      "bytes": 29215
+    },
+    {
+      "path": "01_Student_Content/Day_009/W02_D009_Daily_Project_Assignment.docx",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "506f64adc0bcb62caa51a3e8f334036da127ead7ad439b688ad53d614d2963da",
+      "bytes": 45033
+    },
+    {
+      "path": "01_Student_Content/Day_009/W02_D009_Published_Scoring_Criteria.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "97ce77c8bef3ada4f1e969fc1afcb607b847b48e7fc066b238d7efe9ee0cc9d9",
+      "bytes": 3268
+    },
+    {
+      "path": "01_Student_Content/Day_009/W02_D009_Student_Guide.docx",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "11444adc0b19d265f2cb7dffff681401f220f8d33ddcdea22c8296bd6de32b15",
+      "bytes": 52672
+    },
+    {
+      "path": "01_Student_Content/Day_009/W02_D009_Student_Guide_Book.zip",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "efeea193b2782e039ac8936771caefd008c4cb3a2e1620dfc3f900379063fd88",
+      "bytes": 21348
+    },
+    {
+      "path": "01_Student_Content/Day_009/W02_D009_Student_Guide_Full.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "020aa655e00ca611e1169ddf34dd3cf2b3ddf301682ac2938149e87cd4de6659",
+      "bytes": 56109
+    },
+    {
+      "path": "01_Student_Content/Day_010/W02_D010_Assignment_Description.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "190f65cbe25cc15eef34098ba0bd5680b62ced3974239ffc60c8c0b3f5357ec3",
+      "bytes": 32487
+    },
+    {
+      "path": "01_Student_Content/Day_010/W02_D010_Daily_Project_Assignment.docx",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "586071afa3676fb179975bcb5ec610a9432fadaec30006c1356e6868cc776d7c",
+      "bytes": 46923
+    },
+    {
+      "path": "01_Student_Content/Day_010/W02_D010_Published_Scoring_Criteria.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "bc4aa2a8b144e3cfc44def8f487d767e65edece33091672440f1d31e1b816bd1",
+      "bytes": 3059
+    },
+    {
+      "path": "01_Student_Content/Day_010/W02_D010_Student_Guide.docx",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "06b5ebd8b2afbe0b1558c794a6e8f7ae697e888b65609c6ceb6d2688647464f4",
+      "bytes": 51873
+    },
+    {
+      "path": "01_Student_Content/Day_010/W02_D010_Student_Guide_Book.zip",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "fcff6bd19b423cdea2a91bd218955c772cdfa9db37584c9855ed769df24e7ef5",
+      "bytes": 20843
+    },
+    {
+      "path": "01_Student_Content/Day_010/W02_D010_Student_Guide_Full.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "61f8b1703b8e28f09ce78ebfe4785752a619e1af7abb23dfe014e1c63bc31e0a",
+      "bytes": 52802
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/00_Configuration/D010_assessment_signoff_template.csv",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "f808c44dfa0f58031a9713d450b02514ea493fd54da9f404501c2543d40ee7f0",
+      "bytes": 942
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/00_Configuration/D010_individual_competency_verification_template.csv",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "33ffff68dcd0c45fd156b061dffd1cd262ab8503e4c81f33b9c4b782ac447144",
+      "bytes": 661
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/00_Configuration/activity_configuration.csv",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "3d016d3f70ddf895860c010bb8ea6514da41fd3d4b43d6814e9ea63fc60e7bd8",
+      "bytes": 11702
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/00_Configuration/approval_register.csv",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "1498636583be758fa53320ee010d0eae8bcd9238e2aeb4d1557b5f334ee5556f",
+      "bytes": 413
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/00_Configuration/book_chapter_order.csv",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "c03d11214874d30c7b6709a3f33d241baf2e877f0f0c3a7c1aa735cfda9db7a2",
+      "bytes": 5366
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/00_Configuration/competency_alignment.csv",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "472b4560a2990663203ea10c9eb9a14e04a15c2b9e859be2e6255de294365d9b",
+      "bytes": 30644
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/00_Configuration/competency_framework_crosswalk.csv",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "07c52f6501a80c3b2de8f96a4e802d51fab548bf1d072b3e32fb5074e62cc671",
+      "bytes": 1096
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/00_Configuration/daily_learning_objectives.csv",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "798f8ed641cfaf44600d2e2f4be7c205f05cc421b676273467c7cc1340022d67",
+      "bytes": 2652
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/00_Configuration/offline_QA_results.csv",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "262e839c7d319cd8a2afc36a8d6af0ba03bb722596d19916eb6faf165368a49b",
+      "bytes": 1085
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/00_Configuration/question_answer_audit_INSTRUCTOR_ONLY.csv",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "97c784cdacef0f090e36a38eccea9043c5bce54c6cbd20c2f2d3c8047746b64f",
+      "bytes": 27885
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/00_Configuration/rubric_levels_INSTRUCTOR_ONLY.csv",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "43b255c703b35b78429d54c6564e9bc4133acbfeb01d91ec593f32b3fe56cb93",
+      "bytes": 19859
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/00_Configuration/rubric_levels_STUDENT_SAFE.csv",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "8ac35f4c790b30969c43f1fc60d43b40e3cad671218939f49c941c9f08d9b8fa",
+      "bytes": 20468
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/00_Configuration/staging_QA_checklist.csv",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "5183887a810e3957aa5c579cca26bef22fe5be5a9990155687c358e7e9a4e621",
+      "bytes": 2560
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/00_Configuration/workload_summary.csv",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "5885eca31c8c021edb65f12fe214f924dea42b28c4598f2f8dff31ffc4240f71",
+      "bytes": 3851
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/00_Configuration/workload_totals.csv",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "afca63a67255fa99914f17d70d32618f5d8b76ac79a8ee1fd21714c2277ee8c9",
+      "bytes": 216
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_006/W02_D006_Detailed_Grading_Rubric.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "1f9b79703a74956f5be32ecb05d17e8d6ac5f380d72533108d551a5224ffc46a",
+      "bytes": 45761
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_006/W02_D006_Instructor_Reference.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "bbe6b86232d0d154c7a6d5c9deee21be18fc2d8ef036a77bd6354f43d71cbc97",
+      "bytes": 53456
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_006/W02_D006_Knowledge_Check.docx",
+      "audience": "Controlled offline quiz questions; distribute only at authorized assessment time",
+      "version": "1.0 package snapshot",
+      "sha256": "b9a0f54c9cfc59b8a060394ab1bc738e5f23279cdfc98e7ea87a131651eaf5ea",
+      "bytes": 40402
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_006/W02_D006_Knowledge_Check_Answer_Key.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "d2d393820acedf68311aed047724e6f083a5bea0ee4681d76778f0c3cbbd97da",
+      "bytes": 40759
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_007/W02_D007_Detailed_Grading_Rubric.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "c6f5782974e8487d7b415cc87b72c6df08ad84d83efb8ea369fc315fe03ec5a6",
+      "bytes": 47205
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_007/W02_D007_Instructor_Reference.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "961b1aa9983fb04d0bcc253aaf78ce3b474841ca9dd7ac9adad4ad5eecaed04a",
+      "bytes": 53304
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_007/W02_D007_Knowledge_Check.docx",
+      "audience": "Controlled offline quiz questions; distribute only at authorized assessment time",
+      "version": "1.0 package snapshot",
+      "sha256": "8a6548e784ca3879c315546261ca8d5ad4952207c41f9cb205b8b16bbc01055c",
+      "bytes": 40243
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_007/W02_D007_Knowledge_Check_Answer_Key.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "b7bc0510287e6cb7c857885cfcc13f61a0ec0d46ad02bf2f67858cfadfce0899",
+      "bytes": 40630
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_008/W02_D008_Detailed_Grading_Rubric.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "310c622ffac60e2e11c64fa784cc8acc7012715257f65b0412a3fc41aca6743d",
+      "bytes": 47026
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_008/W02_D008_Instructor_Reference.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "3a125e92f6a38e8e4596c2a712e2cbbb50919efb6d14ca0bc0f10b402f44cf65",
+      "bytes": 52975
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_008/W02_D008_Knowledge_Check.docx",
+      "audience": "Controlled offline quiz questions; distribute only at authorized assessment time",
+      "version": "1.0 package snapshot",
+      "sha256": "e62d7b015590be95671c3827bbf310982424811956678dc3e173f3f9e13c7fef",
+      "bytes": 40465
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_008/W02_D008_Knowledge_Check_Answer_Key.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "8f16f61c9a8245fd2b867564c694e698e3b38f861ed4b6879cb01177ebfc705c",
+      "bytes": 40732
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_009/W02_D009_Detailed_Grading_Rubric.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "a7b408cb212eea74110d2b8b7f84494128cfc15b3d6e8916533c63233e938f81",
+      "bytes": 46901
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_009/W02_D009_Instructor_Reference.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "44c3c324d18761689eaa1ae9576c04d873044ddcf5440d64595e18fe517ba7c0",
+      "bytes": 53315
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_009/W02_D009_Knowledge_Check.docx",
+      "audience": "Controlled offline quiz questions; distribute only at authorized assessment time",
+      "version": "1.0 package snapshot",
+      "sha256": "8a146a957b4b3101df7c080a85d5e4e3db2eee186bb1fed858531adb4e7d0607",
+      "bytes": 40445
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_009/W02_D009_Knowledge_Check_Answer_Key.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "f72f5067c4313f402514d401f53b25907944e6ab5ba5c077ae22830b8ea3a829",
+      "bytes": 40787
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_010/W02_D010_Detailed_Grading_Rubric.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "bdd52bcc273814c77ae7ad924f990568cb6c40ae0c1d5402c9827d4039ec5e13",
+      "bytes": 49218
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_010/W02_D010_Instructor_Reference.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "9b302e834bf2e33212d9bed5327e672d80e07a4b3521f478bed465dc6cb03bdd",
+      "bytes": 56139
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_010/W02_D010_Knowledge_Check.docx",
+      "audience": "Controlled offline quiz questions; distribute only at authorized assessment time",
+      "version": "1.0 package snapshot",
+      "sha256": "89d2f68b2b4d492d6bfcb66a64ec9b1000e8cab1adc292150b0f0ed5ab3820bf",
+      "bytes": 40657
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_010/W02_D010_Knowledge_Check_Answer_Key.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "93d9c62fe17085b8d0dca21e21e6119768cce4e3a338eb264a2ca260d13837a7",
+      "bytes": 40986
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/presentations/READ_ME.html",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "2300cc95a1883e2f16394abcef3053449f51ab119e9a3392eaef8ce96d1d6b87",
+      "bytes": 2182
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/presentations/presentation_source_register.csv",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "758b7ff81161002a6e74cca978dddbb05357f0b8f872f44d2645af4e81da76a1",
+      "bytes": 1367
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/question-bank/W02_All_50_Questions.xml",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "eee4b1e70e30a4de15b7f75fc8ec34a6239d2949512f66c15eca75b8e0280d09",
+      "bytes": 87033
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/question-bank/daily_optional/W02_D006_Knowledge_Check.xml",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "98ecc63b19975903a928eb77bc7e54ef3afb61ba52174e44e0c28e67982729fd",
+      "bytes": 17191
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/question-bank/daily_optional/W02_D007_Knowledge_Check.xml",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "33c18012c43450147dad24c81f5877621d8d598e0effc921507e7bf3ec44a548",
+      "bytes": 16958
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/question-bank/daily_optional/W02_D008_Knowledge_Check.xml",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "5a2fc90728e289aa71eae6c812b83ba74d12dbb2fc3c3e2c0e83cc6c9addd7ab",
+      "bytes": 17501
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/question-bank/daily_optional/W02_D009_Knowledge_Check.xml",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "38b84d77aed79f153b560064408ed56f3e211c56e085d6186087137820114c30",
+      "bytes": 17461
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/question-bank/daily_optional/W02_D010_Knowledge_Check.xml",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "dc9cfe2782c8d03d6d109f7e0772ff4ad4ba296aa7f33e3206ef7623bc23a0f1",
+      "bytes": 18138
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/source_standards/CoreCivic_Daily_Instructional_Design_and_Content_Production_Standard_V2.0_Styled.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "2caf3d1796f652c4afc965dc716536407d00e8cf2aae1f84ad70c436aab677be",
+      "bytes": 49955
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/source_standards/W02_Five_Day_Instructional_Breakdown_AI_Foundations.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "b1f246e86d6d2b03bb2cc17a3bbc83a1c25dda50aedb5105c004bc2a453a4859",
+      "bytes": 49959
+    },
+    {
+      "path": "README.md",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "01602cb412dc0e9bfd1e4e5284ea51e45e2386f5ab79401066f778759d129734",
+      "bytes": 15319
+    }
+  ]
+}

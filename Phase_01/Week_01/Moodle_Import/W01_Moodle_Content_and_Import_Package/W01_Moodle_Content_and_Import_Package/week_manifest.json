@@ -1,0 +1,937 @@
+{
+  "package": "W01_Moodle_Content_and_Import_Package",
+  "version": "1.0",
+  "status": "Staging handoff; actual Moodle validation pending",
+  "week": 1,
+  "phase": 1,
+  "title": "Week 1 — Digital Literacy and Computer Readiness",
+  "days": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "scheduled_minutes": 1800,
+  "live_minutes": 240,
+  "competencies": [
+    "C00.1",
+    "C00.2",
+    "C00.3",
+    "C00.4",
+    "C00.5",
+    "C00.6",
+    "C00.7",
+    "C00.8"
+  ],
+  "dependencies": [
+    "Existing 72-objective competency framework; approved Moodle deployment and roles",
+    "Approved classroom workstation, file manager, text/document editor, Git Bash and student account",
+    "Approved faculty access to local presentation exports"
+  ],
+  "activities": [
+    {
+      "activity_id": "W01_D001_GUIDE",
+      "section": "Week 1 — Digital Literacy and Computer Readiness",
+      "day": 1,
+      "order": 1,
+      "moodle_type": "Book",
+      "display_title": "Day 001 — Student Guide: Computer Hardware, Operating Systems and Desktop Navigation",
+      "content_or_admin_import_file": "01_Student_Content/Day_001/W01_D001_Student_Guide_Book.zip",
+      "attachment_or_category": "01_Student_Content/Day_001/W01_D001_Student_Guide_Full.html",
+      "audience": "Student",
+      "max_grade": "No grade",
+      "target_or_pass": "",
+      "attempts": "",
+      "completion": "View activity; not mastery",
+      "relative_availability": "Day 001, facility-local instructional schedule",
+      "release_control": "Release by instructor; no later-day access until approved",
+      "estimated_effort": "Guided 90 + independent 90",
+      "setup_notes": "Read chapters and complete practice"
+    },
+    {
+      "activity_id": "W01_D001_QUIZ",
+      "section": "Week 1 — Digital Literacy and Computer Readiness",
+      "day": 1,
+      "order": 2,
+      "moodle_type": "Quiz",
+      "display_title": "Day 001 — 10-Question Knowledge Check",
+      "content_or_admin_import_file": "02_Restricted_Instructor_Admin/question-bank/W01_All_50_Questions.xml",
+      "attachment_or_category": "$course$/top/W01 Digital Literacy and Computer Readiness/D001 Knowledge Check",
+      "audience": "Student (activity only)",
+      "max_grade": "10",
+      "target_or_pass": "8/10 target (not a pass gate)",
+      "attempts": "1 initial attempt; instructor-approved extra practice only",
+      "completion": "Receive a grade / attempt; not pass threshold",
+      "relative_availability": "Day 001, facility-local instructional schedule",
+      "release_control": "Instructor-managed after study; release review after authorized window",
+      "estimated_effort": "Within 30 min assessment/review block",
+      "setup_notes": "All 10 named questions from this day only; deferred feedback; shuffle options; each max 1; review answers after instructor releases; no AI/peer answers"
+    },
+    {
+      "activity_id": "W01_D001_PROJECT",
+      "section": "Week 1 — Digital Literacy and Computer Readiness",
+      "day": 1,
+      "order": 3,
+      "moodle_type": "Assignment",
+      "display_title": "Day 001 — Workstation Readiness Checklist",
+      "content_or_admin_import_file": "01_Student_Content/Day_001/W01_D001_Assignment_Description.html",
+      "attachment_or_category": "01_Student_Content/Day_001/W01_D001_Daily_Project_Assignment.docx",
+      "audience": "Student (activity only)",
+      "max_grade": "20",
+      "target_or_pass": "16/20 target (formative)",
+      "attempts": "Instructor-directed revisions; preserve original",
+      "completion": "Submission + grade; designated challenge also requires manual academic signoff",
+      "relative_availability": "Day 001, facility-local instructional schedule",
+      "release_control": "Release with day materials; set due date relative to cohort schedule",
+      "estimated_effort": "90 min hands-on/project",
+      "setup_notes": "1 required file; allow .docx; W01_D001_Workstation_Readiness.docx (completed supplied project worksheet); native rubric five criteria 0–4; individual; submission confirmation; written feedback; retain evidence"
+    },
+    {
+      "activity_id": "W01_D002_GUIDE",
+      "section": "Week 1 — Digital Literacy and Computer Readiness",
+      "day": 2,
+      "order": 1,
+      "moodle_type": "Book",
+      "display_title": "Day 002 — Student Guide: Keyboard, Mouse and Basic Text Editing",
+      "content_or_admin_import_file": "01_Student_Content/Day_002/W01_D002_Student_Guide_Book.zip",
+      "attachment_or_category": "01_Student_Content/Day_002/W01_D002_Student_Guide_Full.html",
+      "audience": "Student",
+      "max_grade": "No grade",
+      "target_or_pass": "",
+      "attempts": "",
+      "completion": "View activity; not mastery",
+      "relative_availability": "Day 002, facility-local instructional schedule",
+      "release_control": "Release by instructor; no later-day access until approved",
+      "estimated_effort": "Guided 90 + independent 90",
+      "setup_notes": "Read chapters and complete practice"
+    },
+    {
+      "activity_id": "W01_D002_QUIZ",
+      "section": "Week 1 — Digital Literacy and Computer Readiness",
+      "day": 2,
+      "order": 2,
+      "moodle_type": "Quiz",
+      "display_title": "Day 002 — 10-Question Knowledge Check",
+      "content_or_admin_import_file": "02_Restricted_Instructor_Admin/question-bank/W01_All_50_Questions.xml",
+      "attachment_or_category": "$course$/top/W01 Digital Literacy and Computer Readiness/D002 Knowledge Check",
+      "audience": "Student (activity only)",
+      "max_grade": "10",
+      "target_or_pass": "8/10 target (not a pass gate)",
+      "attempts": "1 initial attempt; instructor-approved extra practice only",
+      "completion": "Receive a grade / attempt; not pass threshold",
+      "relative_availability": "Day 002, facility-local instructional schedule",
+      "release_control": "Instructor-managed after study; release review after authorized window",
+      "estimated_effort": "Within 30 min assessment/review block",
+      "setup_notes": "All 10 named questions from this day only; deferred feedback; shuffle options; each max 1; review answers after instructor releases; no AI/peer answers"
+    },
+    {
+      "activity_id": "W01_D002_PROJECT",
+      "section": "Week 1 — Digital Literacy and Computer Readiness",
+      "day": 2,
+      "order": 3,
+      "moodle_type": "Assignment",
+      "display_title": "Day 002 — Workplace Notice Editing Challenge",
+      "content_or_admin_import_file": "01_Student_Content/Day_002/W01_D002_Assignment_Description.html",
+      "attachment_or_category": "01_Student_Content/Day_002/W01_D002_Daily_Project_Assignment.docx",
+      "audience": "Student (activity only)",
+      "max_grade": "20",
+      "target_or_pass": "16/20 target (formative)",
+      "attempts": "Instructor-directed revisions; preserve original",
+      "completion": "Submission + grade; designated challenge also requires manual academic signoff",
+      "relative_availability": "Day 002, facility-local instructional schedule",
+      "release_control": "Release with day materials; set due date relative to cohort schedule",
+      "estimated_effort": "90 min hands-on/project",
+      "setup_notes": "2 required files; approved editable extensions e.g. .txt, .docx; W01_D002_Workplace_Notice plus W01_D002_Editing_Checklist (or instructor-enabled online text); native rubric five criteria 0–4; individual; submission confirmation; written feedback; retain evidence"
+    },
+    {
+      "activity_id": "W01_D003_GUIDE",
+      "section": "Week 1 — Digital Literacy and Computer Readiness",
+      "day": 3,
+      "order": 1,
+      "moodle_type": "Book",
+      "display_title": "Day 003 — Student Guide: File Management, File Types and Digital Organization",
+      "content_or_admin_import_file": "01_Student_Content/Day_003/W01_D003_Student_Guide_Book.zip",
+      "attachment_or_category": "01_Student_Content/Day_003/W01_D003_Student_Guide_Full.html",
+      "audience": "Student",
+      "max_grade": "No grade",
+      "target_or_pass": "",
+      "attempts": "",
+      "completion": "View activity; not mastery",
+      "relative_availability": "Day 003, facility-local instructional schedule",
+      "release_control": "Release by instructor; no later-day access until approved",
+      "estimated_effort": "Guided 90 + independent 90",
+      "setup_notes": "Read chapters and complete practice"
+    },
+    {
+      "activity_id": "W01_D003_QUIZ",
+      "section": "Week 1 — Digital Literacy and Computer Readiness",
+      "day": 3,
+      "order": 2,
+      "moodle_type": "Quiz",
+      "display_title": "Day 003 — 10-Question Knowledge Check",
+      "content_or_admin_import_file": "02_Restricted_Instructor_Admin/question-bank/W01_All_50_Questions.xml",
+      "attachment_or_category": "$course$/top/W01 Digital Literacy and Computer Readiness/D003 Knowledge Check",
+      "audience": "Student (activity only)",
+      "max_grade": "10",
+      "target_or_pass": "8/10 target (not a pass gate)",
+      "attempts": "1 initial attempt; instructor-approved extra practice only",
+      "completion": "Receive a grade / attempt; not pass threshold",
+      "relative_availability": "Day 003, facility-local instructional schedule",
+      "release_control": "Instructor-managed after study; release review after authorized window",
+      "estimated_effort": "Within 30 min assessment/review block",
+      "setup_notes": "All 10 named questions from this day only; deferred feedback; shuffle options; each max 1; review answers after instructor releases; no AI/peer answers"
+    },
+    {
+      "activity_id": "W01_D003_PROJECT",
+      "section": "Week 1 — Digital Literacy and Computer Readiness",
+      "day": 3,
+      "order": 3,
+      "moodle_type": "Assignment",
+      "display_title": "Day 003 — Digital Workspace Setup",
+      "content_or_admin_import_file": "01_Student_Content/Day_003/W01_D003_Assignment_Description.html",
+      "attachment_or_category": "01_Student_Content/Day_003/W01_D003_Daily_Project_Assignment.docx",
+      "audience": "Student (activity only)",
+      "max_grade": "20",
+      "target_or_pass": "16/20 target (formative)",
+      "attempts": "Instructor-directed revisions; preserve original",
+      "completion": "Submission + grade; designated challenge also requires manual academic signoff",
+      "relative_availability": "Day 003, facility-local instructional schedule",
+      "release_control": "Release with day materials; set due date relative to cohort schedule",
+      "estimated_effort": "90 min hands-on/project",
+      "setup_notes": "1 required editable file or approved online text; W01_D003_Workspace_Inventory; retain four content files for verification; native rubric five criteria 0–4; individual; submission confirmation; written feedback; retain evidence"
+    },
+    {
+      "activity_id": "W01_D004_GUIDE",
+      "section": "Week 1 — Digital Literacy and Computer Readiness",
+      "day": 4,
+      "order": 1,
+      "moodle_type": "Book",
+      "display_title": "Day 004 — Student Guide: Document Preparation and Git Bash Fundamentals",
+      "content_or_admin_import_file": "01_Student_Content/Day_004/W01_D004_Student_Guide_Book.zip",
+      "attachment_or_category": "01_Student_Content/Day_004/W01_D004_Student_Guide_Full.html",
+      "audience": "Student",
+      "max_grade": "No grade",
+      "target_or_pass": "",
+      "attempts": "",
+      "completion": "View activity; not mastery",
+      "relative_availability": "Day 004, facility-local instructional schedule",
+      "release_control": "Release by instructor; no later-day access until approved",
+      "estimated_effort": "Guided 90 + independent 90",
+      "setup_notes": "Read chapters and complete practice"
+    },
+    {
+      "activity_id": "W01_D004_QUIZ",
+      "section": "Week 1 — Digital Literacy and Computer Readiness",
+      "day": 4,
+      "order": 2,
+      "moodle_type": "Quiz",
+      "display_title": "Day 004 — 10-Question Knowledge Check",
+      "content_or_admin_import_file": "02_Restricted_Instructor_Admin/question-bank/W01_All_50_Questions.xml",
+      "attachment_or_category": "$course$/top/W01 Digital Literacy and Computer Readiness/D004 Knowledge Check",
+      "audience": "Student (activity only)",
+      "max_grade": "10",
+      "target_or_pass": "8/10 target (not a pass gate)",
+      "attempts": "1 initial attempt; instructor-approved extra practice only",
+      "completion": "Receive a grade / attempt; not pass threshold",
+      "relative_availability": "Day 004, facility-local instructional schedule",
+      "release_control": "Instructor-managed after study; release review after authorized window",
+      "estimated_effort": "Within 30 min assessment/review block",
+      "setup_notes": "All 10 named questions from this day only; deferred feedback; shuffle options; each max 1; review answers after instructor releases; no AI/peer answers"
+    },
+    {
+      "activity_id": "W01_D004_PROJECT",
+      "section": "Week 1 — Digital Literacy and Computer Readiness",
+      "day": 4,
+      "order": 3,
+      "moodle_type": "Assignment",
+      "display_title": "Day 004 — Command-Line Workspace and Document Challenge",
+      "content_or_admin_import_file": "01_Student_Content/Day_004/W01_D004_Assignment_Description.html",
+      "attachment_or_category": "01_Student_Content/Day_004/W01_D004_Daily_Project_Assignment.docx",
+      "audience": "Student (activity only)",
+      "max_grade": "20",
+      "target_or_pass": "16/20 target (formative)",
+      "attempts": "Instructor-directed revisions; preserve original",
+      "completion": "Submission + grade; designated challenge also requires manual academic signoff",
+      "relative_availability": "Day 004, facility-local instructional schedule",
+      "release_control": "Release with day materials; set due date relative to cohort schedule",
+      "estimated_effort": "90 min hands-on/project",
+      "setup_notes": "2 required editable files; W01_D004_Workplace_Reference with approved editable extension; W01_D004_Command_Evidence with approved editable extension; retain separate reference and marker locally; native rubric five criteria 0–4; individual; submission confirmation; written feedback; retain evidence"
+    },
+    {
+      "activity_id": "W01_D005_GUIDE",
+      "section": "Week 1 — Digital Literacy and Computer Readiness",
+      "day": 5,
+      "order": 1,
+      "moodle_type": "Book",
+      "display_title": "Day 005 — Student Guide: Moodle Navigation, Digital Safety and Digital Readiness Challenge",
+      "content_or_admin_import_file": "01_Student_Content/Day_005/W01_D005_Student_Guide_Book.zip",
+      "attachment_or_category": "01_Student_Content/Day_005/W01_D005_Student_Guide_Full.html",
+      "audience": "Student",
+      "max_grade": "No grade",
+      "target_or_pass": "",
+      "attempts": "",
+      "completion": "View activity; not mastery",
+      "relative_availability": "Day 005, facility-local instructional schedule",
+      "release_control": "Release by instructor; no later-day access until approved",
+      "estimated_effort": "Guided 60 + independent 120 + rehearsal 60",
+      "setup_notes": "Read chapters and complete practice"
+    },
+    {
+      "activity_id": "W01_D005_PRACTICE",
+      "section": "Week 1 — Digital Literacy and Computer Readiness",
+      "day": 5,
+      "order": 2,
+      "moodle_type": "Assignment",
+      "display_title": "Day 005 — Ungraded practice upload",
+      "content_or_admin_import_file": "01_Student_Content/Day_005/W01_D005_Practice_Upload_Description.html",
+      "attachment_or_category": "",
+      "audience": "Student",
+      "max_grade": "None",
+      "target_or_pass": "",
+      "attempts": "Permit controlled revision; instructor manages",
+      "completion": "Submission required where supported; no grade",
+      "relative_availability": "Day 005, facility-local instructional schedule",
+      "release_control": "Open before rehearsal; keep separate from challenge",
+      "estimated_effort": "Included in guide blocks; no extra minutes",
+      "setup_notes": "1 .txt or approved format; no grade; feedback comments"
+    },
+    {
+      "activity_id": "W01_D005_QUIZ",
+      "section": "Week 1 — Digital Literacy and Computer Readiness",
+      "day": 5,
+      "order": 3,
+      "moodle_type": "Quiz",
+      "display_title": "Day 005 — 10-Question Knowledge Check",
+      "content_or_admin_import_file": "02_Restricted_Instructor_Admin/question-bank/W01_All_50_Questions.xml",
+      "attachment_or_category": "$course$/top/W01 Digital Literacy and Computer Readiness/D005 Knowledge Check",
+      "audience": "Student (activity only)",
+      "max_grade": "10",
+      "target_or_pass": "8/10 target (not a pass gate)",
+      "attempts": "1 initial attempt; instructor-approved extra practice only",
+      "completion": "Receive a grade / attempt; not pass threshold",
+      "relative_availability": "Day 005, facility-local instructional schedule",
+      "release_control": "Instructor-managed after study; release review after authorized window",
+      "estimated_effort": "15 min + review in assessment block",
+      "setup_notes": "All 10 named questions from this day only; deferred feedback; shuffle options; each max 1; review answers after instructor releases; no AI/peer answers"
+    },
+    {
+      "activity_id": "W01_D005_PROJECT",
+      "section": "Week 1 — Digital Literacy and Computer Readiness",
+      "day": 5,
+      "order": 4,
+      "moodle_type": "Assignment",
+      "display_title": "Day 005 — Digital Readiness Challenge",
+      "content_or_admin_import_file": "01_Student_Content/Day_005/W01_D005_Assignment_Description.html",
+      "attachment_or_category": "01_Student_Content/Day_005/W01_D005_Daily_Project_Assignment.docx",
+      "audience": "Student (activity only)",
+      "max_grade": "20",
+      "target_or_pass": "16/20 plus eight verified objectives and essential conditions",
+      "attempts": "Initial + up to two standard reassessments after documented remediation; extra approval",
+      "completion": "Submission + grade; designated challenge also requires manual academic signoff",
+      "relative_availability": "Day 005, facility-local instructional schedule",
+      "release_control": "Instructor opens assessment after rehearsal/quiz",
+      "estimated_effort": "90 min designated assessment, included in assessment block",
+      "setup_notes": "3 required files; approved editable notice format and .txt; W01_D005_Service_Notice (editable extension), W01_D005_Reference.txt, W01_D005_Readiness_Evidence.txt; native rubric five criteria 0–4; individual; submission confirmation; written feedback; retain evidence"
+    }
+  ],
+  "presentation_sources": [
+    {
+      "day_id": "W01_D001",
+      "expected_filename": "W01_D001_Instructor_Presentation.pptx",
+      "source_link": "https://chatgpt.com/space/page_5d4d5dc8770481919d78fb75b92f4570",
+      "handling": "Instructor only; open deck and export/download PPTX in UI if available; store under this folder; verify slides and notes before use"
+    },
+    {
+      "day_id": "W01_D002",
+      "expected_filename": "W01_D002_Instructor_Presentation.pptx",
+      "source_link": "https://chatgpt.com/space/page_11b2d52e33348191a9304c7ef0e59718",
+      "handling": "Instructor only; open deck and export/download PPTX in UI if available; store under this folder; verify slides and notes before use"
+    },
+    {
+      "day_id": "W01_D003",
+      "expected_filename": "W01_D003_Instructor_Presentation.pptx",
+      "source_link": "https://chatgpt.com/space/page_fd18dbf944e881919e09a2c265324602",
+      "handling": "Instructor only; open deck and export/download PPTX in UI if available; store under this folder; verify slides and notes before use"
+    },
+    {
+      "day_id": "W01_D004",
+      "expected_filename": "W01_D004_Instructor_Presentation.pptx",
+      "source_link": "https://chatgpt.com/space/page_a4839bd1b8348191964ae6780240f47a",
+      "handling": "Instructor only; open deck and export/download PPTX in UI if available; store under this folder; verify slides and notes before use"
+    },
+    {
+      "day_id": "W01_D005",
+      "expected_filename": "W01_D005_Instructor_Presentation.pptx",
+      "source_link": "https://chatgpt.com/space/page_fbf418e411c481919c60c31d3a035efa",
+      "handling": "Instructor only; open deck and export/download PPTX in UI if available; store under this folder; verify slides and notes before use"
+    }
+  ],
+  "student_content_directory": "01_Student_Content",
+  "restricted_directory": "02_Restricted_Instructor_Admin",
+  "native_imports": [
+    "Question-bank XML (weekly OR daily)",
+    "Book chapter ZIP files"
+  ],
+  "not_native_imports": [
+    "This complete ZIP",
+    "Activity configuration CSV",
+    "Rubric levels CSV",
+    "Competency mappings CSV"
+  ],
+  "files": [
+    {
+      "path": "00_START_HERE.html",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "906df1a1fdbb5cace4df90a4ba252ac073d7a19d19fdb8198e757967060dc019",
+      "bytes": 15808
+    },
+    {
+      "path": "01_Student_Content/Day_001/W01_D001_Assignment_Description.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "4c0ce01fc1c2756d5e44d4373dcda6ec1f38e51a382d3a8c232b4258d5d2be3d",
+      "bytes": 14831
+    },
+    {
+      "path": "01_Student_Content/Day_001/W01_D001_Daily_Project_Assignment.docx",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "1a57bb90892002d1e4f9074337f8a216e87fc00fd1a5e1316441047bc7085024",
+      "bytes": 41907
+    },
+    {
+      "path": "01_Student_Content/Day_001/W01_D001_Published_Scoring_Criteria.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "45929ce05265c94396374a35b60698caa675984a0563e1229b0524aa253bfe16",
+      "bytes": 2810
+    },
+    {
+      "path": "01_Student_Content/Day_001/W01_D001_Student_Guide.docx",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "b2d865e063eaae1cbe8cd824668e0c031283da57419fcf33b7557d0659b7d775",
+      "bytes": 50772
+    },
+    {
+      "path": "01_Student_Content/Day_001/W01_D001_Student_Guide_Book.zip",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "a73f636eccb59b5342776333cf7df00b3f23236e6d587ab9875b15d45bc83430",
+      "bytes": 19477
+    },
+    {
+      "path": "01_Student_Content/Day_001/W01_D001_Student_Guide_Full.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "8ffa404231398dfc5b89d23819d9a23db5ae8990a443227a3374d1329e8b141a",
+      "bytes": 49164
+    },
+    {
+      "path": "01_Student_Content/Day_002/W01_D002_Assignment_Description.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "78aa39221941387e8ea3e6b84000953d9cfb8d2f3c5028386e88e41bba683658",
+      "bytes": 13433
+    },
+    {
+      "path": "01_Student_Content/Day_002/W01_D002_Daily_Project_Assignment.docx",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "f4c6c89ab4502bf1e1478f231cf98207d23371c81dd406e2c2d5b5fb85a2cd65",
+      "bytes": 42335
+    },
+    {
+      "path": "01_Student_Content/Day_002/W01_D002_Published_Scoring_Criteria.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "ef14d77e3e5770398fee849aecb2aa7e48d9b0e0b74855d30c95bef309f6e503",
+      "bytes": 2806
+    },
+    {
+      "path": "01_Student_Content/Day_002/W01_D002_Student_Guide.docx",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "0db4ec04b2b90cf2e212e19ab6879f0bfa40363029976f01548be880fd8abca2",
+      "bytes": 51161
+    },
+    {
+      "path": "01_Student_Content/Day_002/W01_D002_Student_Guide_Book.zip",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "cac61ea01f30a1541fc53dd00d904729c833f83c43ea67bd5b9cee947c42bb98",
+      "bytes": 19990
+    },
+    {
+      "path": "01_Student_Content/Day_002/W01_D002_Student_Guide_Full.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "669d89eb691b3cc2aec01defc0f442bdd97aa5db911484c51648dc5c2801d051",
+      "bytes": 49790
+    },
+    {
+      "path": "01_Student_Content/Day_003/W01_D003_Assignment_Description.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "be77e3a5f69275a987824681e3a84dde303c963bdc8ead8eb2c1bb0f75857715",
+      "bytes": 15526
+    },
+    {
+      "path": "01_Student_Content/Day_003/W01_D003_Daily_Project_Assignment.docx",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "3a00f075fb683693440e1cbf81f59960a5cf0d5f0cd6247a8126274bff5352be",
+      "bytes": 42408
+    },
+    {
+      "path": "01_Student_Content/Day_003/W01_D003_Published_Scoring_Criteria.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "46f8078216046f40e1a3243120869539abda0d104f0049c7a415a28ec9e856b6",
+      "bytes": 2829
+    },
+    {
+      "path": "01_Student_Content/Day_003/W01_D003_Student_Guide.docx",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "ad66898f2524fbacd5bcd82da312d073d0b5e027c0e7aa5cb14adaeddaca0b3f",
+      "bytes": 51182
+    },
+    {
+      "path": "01_Student_Content/Day_003/W01_D003_Student_Guide_Book.zip",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "e319f1bec239430b10bca440677bfbb7986c820c7c9ee6b60d511bd32c2c216d",
+      "bytes": 20207
+    },
+    {
+      "path": "01_Student_Content/Day_003/W01_D003_Student_Guide_Full.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "bd802b287b286b649f9af092645bdd1d57b11c08334a05b8170f0c3bc1f0537b",
+      "bytes": 53129
+    },
+    {
+      "path": "01_Student_Content/Day_004/W01_D004_Assignment_Description.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "a2465b53807ce6c168882051e7b1978f402075e74fbc9a8e8111856e6a0be1a7",
+      "bytes": 17486
+    },
+    {
+      "path": "01_Student_Content/Day_004/W01_D004_Daily_Project_Assignment.docx",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "feb7b0ded8cf10264b2be428a49da24e7a6a60caf23cb35e3d28eae0c4f30d22",
+      "bytes": 42619
+    },
+    {
+      "path": "01_Student_Content/Day_004/W01_D004_Published_Scoring_Criteria.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "851ad2bafcc3f5879d9f033325b4a00c0b81405874160b33b87e413e98932186",
+      "bytes": 2863
+    },
+    {
+      "path": "01_Student_Content/Day_004/W01_D004_Student_Guide.docx",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "e3b29832a04058934bc5f1d7f6a5f62122fe2fde05bb82eee5545ebca5a77232",
+      "bytes": 50888
+    },
+    {
+      "path": "01_Student_Content/Day_004/W01_D004_Student_Guide_Book.zip",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "72e589b28b6bb5ef6480c448276290d8604f769b07317004e3f2445396d02271",
+      "bytes": 19967
+    },
+    {
+      "path": "01_Student_Content/Day_004/W01_D004_Student_Guide_Full.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "e8fbc68cb1788378adc9ed79e2f1438f38b7f5fba80ef8eb4cd1eb3c0a7bc943",
+      "bytes": 48869
+    },
+    {
+      "path": "01_Student_Content/Day_005/W01_D005_Assignment_Description.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "138f3fec6af21b9f2f80cb2dc1db4caa4df7b302321f6abc88938a843b605eff",
+      "bytes": 20479
+    },
+    {
+      "path": "01_Student_Content/Day_005/W01_D005_Daily_Project_Assignment.docx",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "024cc314d4684ea112529afa2a266b925e8c502a4ccc2dcbca77da348ed4d7fb",
+      "bytes": 43636
+    },
+    {
+      "path": "01_Student_Content/Day_005/W01_D005_Practice_Upload_Description.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "5b15cf3a1bc2da0270f64df8d76e341c29440fbc86b03f8ed2799a4cc1cdb18a",
+      "bytes": 1040
+    },
+    {
+      "path": "01_Student_Content/Day_005/W01_D005_Published_Scoring_Criteria.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "1efa2d788cd763769b6189bf441c53dce0e71777921c2333376986265ff70d2d",
+      "bytes": 2867
+    },
+    {
+      "path": "01_Student_Content/Day_005/W01_D005_Student_Guide.docx",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "d7789da231fc5525a14daa25427d9789821a9b44a7c9f3662c39d0e98ba9219f",
+      "bytes": 52030
+    },
+    {
+      "path": "01_Student_Content/Day_005/W01_D005_Student_Guide_Book.zip",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "d058b03c02e0443374d04f77ed0136ddd97fd1649791eb162abffd0b10a315e0",
+      "bytes": 21879
+    },
+    {
+      "path": "01_Student_Content/Day_005/W01_D005_Student_Guide_Full.html",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "5d5ef754b00c635f5d9dfb434182e80c2b0a23a20e63cb0346bf0584da1a5ecc",
+      "bytes": 52131
+    },
+    {
+      "path": "01_Student_Content/Supporting_Resources/READ_ME.txt",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "ad31eb9e285973c62b6ecf60109380e22f0a10bdf18578029893efa54f2487ce",
+      "bytes": 514
+    },
+    {
+      "path": "01_Student_Content/Supporting_Resources/W01_D001_Practice_Notice.txt",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "ed9d5be56d91af491b8cf97a49ac8e59f0d43ec67624ef807d09f101ec7a67d3",
+      "bytes": 274
+    },
+    {
+      "path": "01_Student_Content/Supporting_Resources/W01_D002_Practice_Note.txt",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "45f6b5dcf9ed049d71b52c7cc6ca60f814e8628f4931f195c73eb8875baaf659",
+      "bytes": 208
+    },
+    {
+      "path": "01_Student_Content/Supporting_Resources/W01_D004_Optional_Practice_Reference.txt",
+      "audience": "Student-facing; schedule-controlled",
+      "version": "1.0 package snapshot",
+      "sha256": "ca836a464598d9303655c979fa011a6ef7f0d24b1c173d028d831e7f1634b916",
+      "bytes": 56
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/00_Configuration/D005_individual_competency_verification_template.csv",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "cf3a08d522254d2a1645cefb6d9f101941930daf0618194fc144aafdb85db9c1",
+      "bytes": 622
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/00_Configuration/activity_configuration.csv",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "ec7db80be7689221946953dd05cf722ab413f1c9423e361ed07f6cfaee23b51e",
+      "bytes": 11164
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/00_Configuration/approval_register.csv",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "7986779464ef0e5c7eda105e2259a2d7aacc62138d0e5f272e2f64de5e340a9e",
+      "bytes": 383
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/00_Configuration/book_chapter_order.csv",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "302b45ab824e69dce67d6aae641f274195cb5028d112d9f85e272a00a38dc329",
+      "bytes": 4944
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/00_Configuration/competency_alignment.csv",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "27e345a847d664f2a7039cdabdeafe13838c2c425821101a46d488ab39444e1d",
+      "bytes": 21845
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/00_Configuration/competency_framework_crosswalk.csv",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "0d2b6a39db3dbf47730312386a081964926dc5f809adc23925e8480ca628e17f",
+      "bytes": 1355
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/00_Configuration/offline_QA_results.csv",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "ea08abd3dfb62668a239864f34596098267fa318c78303ada2f26ef88cdf4ced",
+      "bytes": 735
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/00_Configuration/question_answer_audit_INSTRUCTOR_ONLY.csv",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "edda402db4bf99b6bb302dbeeceaed85443d7d46b7c2824279e80c06756b2488",
+      "bytes": 26798
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/00_Configuration/rubric_levels_INSTRUCTOR_ONLY.csv",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "2f26ea3200fbf1e64dfbf34443f19f97488e5d041e6f6966c735462053c0a9b3",
+      "bytes": 18006
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/00_Configuration/staging_QA_checklist.csv",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "798cd260319ea173c39d948fd8870d17976bc919212a5d77b42af9ca62dc8ad2",
+      "bytes": 2218
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/00_Configuration/workload_summary.csv",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "1205a4e1adaa8c8d29f2501a8b1f9755939b54b98e0c4aeb1f389d793f5c757e",
+      "bytes": 4172
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/00_Configuration/workload_totals.csv",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "c1653daaad5957dd5dd3de7d0fcb45187d5f614c8875841e98dec9d836ab8660",
+      "bytes": 241
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_001/W01_D001_Detailed_Grading_Rubric.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "baefd8aed8203bdd68cfc3e9bcfb71d460b497b4a027bca78af4843d3126d3ad",
+      "bytes": 42724
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_001/W01_D001_Instructor_Reference.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "c43f91f4156cd7ea9244c570b65cf615904f8899e85770178c8e1dd0261d04d8",
+      "bytes": 46172
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_001/W01_D001_Knowledge_Check.docx",
+      "audience": "Controlled offline quiz questions; distribute only at authorized assessment time",
+      "version": "1.0 package snapshot",
+      "sha256": "a008a258e7ecf4bd6ba673aebce8247cd24db4ccd6782a27e63233f20910c23f",
+      "bytes": 40266
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_001/W01_D001_Knowledge_Check_Answer_Key.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "cdec28b63bb955cab7ce0a5a7d5bcc89afa2ea4a864f6b5b7eb0f7e143417272",
+      "bytes": 40568
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_002/W01_D002_Detailed_Grading_Rubric.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "89043142a00586c83f32502805c571560530a39b6c29ef0f5ed9516455e13616",
+      "bytes": 43944
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_002/W01_D002_Instructor_Reference.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "a1cddf88975b15ad2920ea38f9ffa4b6a85ea9324af79c4d8f485b834e2f0114",
+      "bytes": 46298
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_002/W01_D002_Knowledge_Check.docx",
+      "audience": "Controlled offline quiz questions; distribute only at authorized assessment time",
+      "version": "1.0 package snapshot",
+      "sha256": "c3e52fd999f7ad442ac80e7a58f6bbeaeb440b8df97f330d0ace5ae9644ebd2e",
+      "bytes": 40237
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_002/W01_D002_Knowledge_Check_Answer_Key.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "9ab7af70436854a27aa4dbaeffc3da3f39430f76f93818061a04171161d2a17a",
+      "bytes": 40605
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_003/W01_D003_Detailed_Grading_Rubric.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "ae2d43e6c4b0a21285f556feb0f7e5ec081ff8c3d07a6c29548ab7c1d4b74b82",
+      "bytes": 43728
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_003/W01_D003_Instructor_Reference.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "5682d0e4d21e3cf1beaeab8e699d56898d962e2aac9b3cf1da5a41ad17273958",
+      "bytes": 46170
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_003/W01_D003_Knowledge_Check.docx",
+      "audience": "Controlled offline quiz questions; distribute only at authorized assessment time",
+      "version": "1.0 package snapshot",
+      "sha256": "066bcf7e85bb4c819c562c9b040164a94159f4b42060c533b5714e4d646b8515",
+      "bytes": 40210
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_003/W01_D003_Knowledge_Check_Answer_Key.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "2ccb9291e8942c6c09e929d22113795160670c8b0f9b740391f864feb3fc320d",
+      "bytes": 40565
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_004/W01_D004_Detailed_Grading_Rubric.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "43350e6565015a69e73d6e8c1f0437969f11f30a64184679c028dbcfb7b7d58f",
+      "bytes": 43803
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_004/W01_D004_Instructor_Reference.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "8e802f35459039719012868232c12518700962ed73c0502f30975d169bc8dc52",
+      "bytes": 46160
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_004/W01_D004_Knowledge_Check.docx",
+      "audience": "Controlled offline quiz questions; distribute only at authorized assessment time",
+      "version": "1.0 package snapshot",
+      "sha256": "ad21195dede2a2321040ffd42e7045830d0094ed10d91b5c86a8bd7fd8a0a007",
+      "bytes": 40270
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_004/W01_D004_Knowledge_Check_Answer_Key.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "35a620d7f4c845b6ee6733e0f0f99ade1feb93ee21dd98e8291e7fcc8b345192",
+      "bytes": 40625
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_005/W01_D005_Detailed_Grading_Rubric.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "038b70415b7678e902a9956ea6651bacd8a92b4068d3c2b67c256b2e42daa130",
+      "bytes": 44804
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_005/W01_D005_Instructor_Reference.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "ebde5ea1ab96cb9e3a71c63b091c6f1310a9a068268ee8687eeb94e6995cafd0",
+      "bytes": 47923
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_005/W01_D005_Knowledge_Check.docx",
+      "audience": "Controlled offline quiz questions; distribute only at authorized assessment time",
+      "version": "1.0 package snapshot",
+      "sha256": "700684d495e77958e8c852f995bf6143ca5c7373c74daad02ee346cc1f2d0962",
+      "bytes": 40338
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/Day_005/W01_D005_Knowledge_Check_Answer_Key.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "ed69435800ff2288b77f4decb538e11a6668db240645c36d68e06737a11393a7",
+      "bytes": 40655
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/presentations/READ_ME.html",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "a58d2c3416b3094f11ee568d9d7f031a7e39ba0d859a7e997d7d9f8496602033",
+      "bytes": 1744
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/presentations/presentation_source_register.csv",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "13f0d6c1a1556f2f0468b2734355284c634b5e9e7ea07e687233288fdc1c533e",
+      "bytes": 1292
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/question-bank/W01_All_50_Questions.xml",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "e192a0ddca45ad05843e11d749365b6c151e2de20fdeec786f8b1e30da9088cf",
+      "bytes": 84760
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/question-bank/daily_optional/W01_D001_Knowledge_Check.xml",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "008f5858b714d13d3156542373609d3b7398b0972c67a3990f8edf16467a51c8",
+      "bytes": 16853
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/question-bank/daily_optional/W01_D002_Knowledge_Check.xml",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "dddaa26a57227ef32220becae3f057e5b2d8783cedc0c7890133d02ae2358cb8",
+      "bytes": 17060
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/question-bank/daily_optional/W01_D003_Knowledge_Check.xml",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "dc22c6df865d7bd8505249f9ad56bc58a327dbf1f3573b6c3d50b0fad8c55067",
+      "bytes": 16879
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/question-bank/daily_optional/W01_D004_Knowledge_Check.xml",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "f3bb60f1697f817d0af377c26a47ad6ecf6394771591b0ec170a928b7480d23c",
+      "bytes": 16922
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/question-bank/daily_optional/W01_D005_Knowledge_Check.xml",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "4bd9edd9bd8a6c0077ef0a1b7e2cca965837b783e08ce7df51a74ddfb5a0b9ab",
+      "bytes": 17262
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/source_standards/CoreCivic_Daily_Instructional_Design_and_Content_Production_Standard_V2.0_Styled.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "2caf3d1796f652c4afc965dc716536407d00e8cf2aae1f84ad70c436aab677be",
+      "bytes": 49955
+    },
+    {
+      "path": "02_Restricted_Instructor_Admin/source_standards/W01_Five_Day_Instructional_Breakdown_Digital_Literacy_and_Computer_Readiness.docx",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "cf016e66936e6ca8ce7bb84eb6d76fbc56e3676ce0700287cd62083f650a2d55",
+      "bytes": 51216
+    },
+    {
+      "path": "README.md",
+      "audience": "Restricted instructor/admin; not publishable",
+      "version": "1.0 package snapshot",
+      "sha256": "008cbf23f4df3cfa507db67066ae1218a7f7a2997f820be23818a1e56a3f55bf",
+      "bytes": 14687
+    }
+  ]
+}
